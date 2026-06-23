@@ -1,0 +1,123 @@
+
+
+## Task 2: WeatherWebApp
+
+
+### 1. Candidate Details
+
+Name: Nikhil Kumar
+Email: patelnikhl5245@gmail.com
+Phone: +91-8176801194
+College: ABES Institue of Technology,Ghaziab
+
+
+-
+
+### 2. Task Title
+
+Weather App using API Integration
+
+---
+
+### 3. Objective
+
+Develop a responsive Weather Application that fetches real-time weather information from an external API and displays current weather conditions based on the user's searched location.
+
+---
+
+### 4. Technologies Used
+
+• HTML5
+• CSS3
+• JavaScript (ES6)
+• Weather API (OpenWeatherMap API)
+
+---
+
+### 5. Features Implemented
+
+• Search weather by city name
+• Display current temperature and weather condition
+• Show humidity and wind speed
+• Dynamic weather icons
+• Error handling for invalid city names
+• Responsive design for mobile and desktop devices
+
+---
+
+### 6. Project Screenshots
+
+![alt text](image-5.png)
+
+---
+
+### 7. Code Snippets
+![alt text](image-6.png)
+![alt text](image-7.png)
+![alt text](image-8.png)
+
+
+#### API Fetch Request
+
+```javascript
+const response = await fetch(
+  `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric`
+);
+const data = await response.json();
+```
+
+#### Display Weather Data
+
+```javascript
+temperature.innerText = `${data.main.temp}°C`;
+cityName.innerText = data.name;
+humidity.innerText = `${data.main.humidity}%`;
+wind.innerText = `${data.wind.speed} km/h`;
+```
+
+---
+
+### 8. Commands Used
+
+git init
+git add .
+git commit -m "Weather App Project"
+git branch -M main
+git remote add origin <https://github.com/patelnikhil5245-blip/Weather-WebApp>
+git push -u origin main
+
+---
+
+### 9. GitHub Repository Link
+
+https://github.com/patelnikhil5245-blip/Weather-WebApp
+---pp
+
+---
+
+### 10. Live Project Link
+
+https://patelnikhil5245-blip.github.io/Weather-WebApp/
+
+---
+
+### 11. Challenges Faced
+
+• Understanding API integration and JSON responses.
+• Handling invalid user inputs and API errors.
+• Designing a responsive and user-friendly interface.
+
+---
+
+### 12. Learning Outcomes
+
+• Working with REST APIs and Fetch API.
+• Handling asynchronous JavaScript using async/await.
+• Parsing JSON data and updating the DOM dynamically.
+• Deploying frontend projects using GitHub and Vercel.
+
+---
+
+### 13. Conclusion
+
+Successfully developed and deployed a responsive Weather App that provides real-time weather information using API integration. The project enhanced my understanding of JavaScript, API handling, asynchronous programming, and modern frontend development practices.
